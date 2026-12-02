@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:01:12+09:00",
+ "updated": "2026-12-03T02:31:01+09:00",
  "items": [
   {
    "key": "ko-SH001",
@@ -136,7 +136,7 @@
    "due": true,
    "ig": "ok",
    "threads": "ok",
-   "tiktok": "scheduled"
+   "tiktok": "ok"
   },
   {
    "key": "ko-SH009",
@@ -144,7 +144,7 @@
    "due": true,
    "ig": "ok",
    "threads": "ok",
-   "tiktok": "scheduled"
+   "tiktok": "ok"
   },
   {
    "key": "en-SH009",
@@ -166,7 +166,7 @@
    "due": true,
    "ig": "ok",
    "threads": "ok",
-   "tiktok": "scheduled"
+   "tiktok": "ok"
   },
   {
    "key": "ko-SH011",
@@ -174,7 +174,7 @@
    "due": true,
    "ig": "ok",
    "threads": "ok",
-   "tiktok": "scheduled"
+   "tiktok": "ok"
   },
   {
    "key": "en-SH011",
