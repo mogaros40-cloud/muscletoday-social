@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T02:01:02+09:00",
+ "updated": "2026-12-06T09:01:12+09:00",
  "items": [
   {
    "key": "ko-SH001",
@@ -1038,9 +1038,9 @@
   {
    "key": "en-SH068",
    "at": "2026-12-06T09:00:00+09:00",
-   "due": false,
-   "ig": "scheduled",
-   "threads": "scheduled"
+   "due": true,
+   "ig": "ok",
+   "threads": "ok"
   },
   {
    "key": "en-LV003T",
