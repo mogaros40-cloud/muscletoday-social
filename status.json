@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:00:57+09:00",
+ "updated": "2026-12-14T12:01:05+09:00",
  "items": [
   {
    "key": "ko-SH001",
@@ -1292,10 +1292,10 @@
   {
    "key": "ko-SH084",
    "at": "2026-12-14T12:00:00+09:00",
-   "due": false,
-   "ig": "scheduled",
-   "threads": "scheduled",
-   "tiktok": "none"
+   "due": true,
+   "ig": "ok",
+   "threads": "ok",
+   "tiktok": "sending"
   },
   {
    "key": "ko-SH085",
