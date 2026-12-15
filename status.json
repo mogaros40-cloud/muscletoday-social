@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:15:55+09:00",
+ "updated": "2026-12-15T15:01:06+09:00",
  "items": [
   {
    "key": "ko-SH001",
@@ -567,7 +567,7 @@
    "due": true,
    "ig": "ok",
    "threads": "ok",
-   "tiktok": "missing",
+   "tiktok": "sending",
    "last_error": "2026-11-20T19:00:51.543761+09:00 post_threads: 처리 실패 18031872713888387: {'id': '18031872713888387', 'status': 'ERROR'}"
   },
   {
