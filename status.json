@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:01:13+09:00",
+ "updated": "2026-12-18T12:01:13+09:00",
  "items": [
   {
    "key": "ko-SH001",
@@ -1412,10 +1412,11 @@
   {
    "key": "ko-SH092",
    "at": "2026-12-18T12:00:00+09:00",
-   "due": false,
-   "ig": "scheduled",
-   "threads": "scheduled",
-   "tiktok": "none"
+   "due": true,
+   "ig": "missing",
+   "threads": "missing",
+   "tiktok": "sending",
+   "last_error": "2026-12-18T12:01:13.585683+09:00 post_threads: 처리 실패 18035614058888387: {'id': '18035614058888387', 'status': 'ERROR'}"
   },
   {
    "key": "ko-SH093",
