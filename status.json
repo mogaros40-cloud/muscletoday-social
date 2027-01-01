@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:30:52+09:00",
+ "updated": "2027-01-02T06:45:44+09:00",
  "items": [
   {
    "key": "ko-SH001",
@@ -1852,7 +1852,7 @@
    "due": true,
    "ig": "ok",
    "threads": "missing",
-   "last_error": "2027-01-02T06:30:52.011835+09:00 post_threads: 400 https://graph.threads.net/v1.0/29455492690806105/threads {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27"
+   "last_error": "2027-01-02T06:45:44.854036+09:00 post_threads: 400 https://graph.threads.net/v1.0/29455492690806105/threads {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27"
   },
   {
    "key": "en-SH122",
