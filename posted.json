@@ -2970,7 +2970,8 @@
    "2027-01-02T11:15:37.979789+09:00 post_threads: 400 https://graph.threads.net/v1.0/29455492690806105/threads {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27 04:07:35 PST. The current time is Friday, 01-Jan-27 18:15:38 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A-mLK2MRgH_-f9StyugqJzY\"}}",
    "2027-01-02T11:31:01.628573+09:00 post_threads: 400 https://graph.threads.net/v1.0/29455492690806105/threads {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27 04:07:35 PST. The current time is Friday, 01-Jan-27 18:31:01 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AzeycIBJaP5Ws2cyGWbr6Un\"}}",
    "2027-01-02T11:45:44.431591+09:00 post_threads: 400 https://graph.threads.net/v1.0/29455492690806105/threads {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27 04:07:35 PST. The current time is Friday, 01-Jan-27 18:45:44 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A6NdzlMpXpWYwikGaKUTAKv\"}}",
-   "2027-01-02T11:51:21.533361+09:00 post_threads: 400 https://graph.threads.net/v1.0/29455492690806105/threads {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27 04:07:35 PST. The current time is Friday, 01-Jan-27 18:51:21 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AUy6ERPwgAOnDGkTvwadnv8\"}}"
+   "2027-01-02T11:51:21.533361+09:00 post_threads: 400 https://graph.threads.net/v1.0/29455492690806105/threads {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27 04:07:35 PST. The current time is Friday, 01-Jan-27 18:51:21 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AUy6ERPwgAOnDGkTvwadnv8\"}}",
+   "2027-01-02T12:01:00.106731+09:00 post_threads: 400 https://graph.threads.net/v1.0/29455492690806105/threads {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27 04:07:35 PST. The current time is Friday, 01-Jan-27 19:01:00 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AsT5_W3aUGdRIYGuq172xJv\"}}"
   ]
  },
  "en-SH122": {
@@ -2990,7 +2991,19 @@
    "2027-01-02T11:15:37.979789+09:00 post_threads: 400 https://graph.threads.net/v1.0/29455492690806105/threads {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27 04:07:35 PST. The current time is Friday, 01-Jan-27 18:15:38 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AVyV7ytKJBbm3c70Pex8U-0\"}}",
    "2027-01-02T11:31:01.628573+09:00 post_threads: 400 https://graph.threads.net/v1.0/29455492690806105/threads {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27 04:07:35 PST. The current time is Friday, 01-Jan-27 18:31:01 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"ATvHTL4ktVcHfpyqgZTe4QA\"}}",
    "2027-01-02T11:45:44.431591+09:00 post_threads: 400 https://graph.threads.net/v1.0/29455492690806105/threads {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27 04:07:35 PST. The current time is Friday, 01-Jan-27 18:45:44 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"A8B8HWXs8DYv67tDwYpLUF6\"}}",
-   "2027-01-02T11:51:21.533361+09:00 post_threads: 400 https://graph.threads.net/v1.0/29455492690806105/threads {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27 04:07:35 PST. The current time is Friday, 01-Jan-27 18:51:21 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AB2Sa2yIRqYBbNwNktDoxlB\"}}"
+   "2027-01-02T11:51:21.533361+09:00 post_threads: 400 https://graph.threads.net/v1.0/29455492690806105/threads {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27 04:07:35 PST. The current time is Friday, 01-Jan-27 18:51:21 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AB2Sa2yIRqYBbNwNktDoxlB\"}}",
+   "2027-01-02T12:01:00.106731+09:00 post_threads: 400 https://graph.threads.net/v1.0/29455492690806105/threads {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27 04:07:35 PST. The current time is Friday, 01-Jan-27 19:01:00 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AC8QRrh1E63P6t_DO2e9Gtu\"}}"
   ]
+ },
+ "ko-SH122": {
+  "ig_container": "17883900306671908",
+  "ig_id": "18117044414620623",
+  "ig_comment": "18168414277498419",
+  "errors": [
+   "2027-01-02T12:01:00.106731+09:00 post_threads: 400 https://graph.threads.net/v1.0/28830965686511858/threads {\"error\":{\"message\":\"Error validating access token: Session has expired on Friday, 01-Jan-27 04:06:05 PST. The current time is Friday, 01-Jan-27 19:02:48 PST.\",\"code\":190,\"type\":\"OAuthException\",\"error_subcode\":0,\"fbtrace_id\":\"AONdf6zoQp8OrZuljHN8s6W\"}}"
+  ],
+  "tt_id": "buffer:6b3868d97dc5efb273942763",
+  "tt_checked": "2027-01-02T12:01:00+09:00",
+  "tt_status": "sending"
  }
 }
